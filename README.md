@@ -33,7 +33,7 @@ A collection of curated, ABRicate-compatible nucleotide databases enabling rapid
 ## Installation
 
 ```bash
-git clone https://github.com/<user>/haemophilus-typing-mge-db.git
+git clone https://github.com/Pot-M/haemophilus-typing-mge-db.git
 cd haemophilus-typing-mge-db
 
 cp -r Abricate_DB/* /path/to/abricate/db/   # copy into the ABRicate db directory
