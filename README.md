@@ -1,0 +1,1 @@
+# haemophilus-typing-mge-db
